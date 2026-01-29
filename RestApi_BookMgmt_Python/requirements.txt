@@ -1,0 +1,8 @@
+fastapi
+pydantic
+sqlalchemy
+sqlalchemy.orm
+uvicorn
+pytest
+pytest-asyncio
+httpx
