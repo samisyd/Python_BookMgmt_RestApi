@@ -270,10 +270,7 @@ The API includes error handling for common scenarios:
 - Rating and review system
 - Database migrations with Alembic
 
-## License
-
-This project is provided as-is for educational purposes.
-
 ## Contact
 
 For questions or issues, please contact the project maintainer.
+
